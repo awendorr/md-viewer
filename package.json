@@ -1,0 +1,27 @@
+{
+  "name": "md-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable Markdown viewer extension for Firefox (Zen) and Chromium browsers",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:firefox": "node scripts/build.mjs firefox",
+    "build:chrome": "node scripts/build.mjs chrome",
+    "package": "node scripts/build.mjs && node scripts/package.mjs",
+    "lint:firefox": "addons-linter dist/firefox",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "dompurify": "3.5.1",
+    "highlight.js": "11.12.0",
+    "katex": "0.19.1",
+    "marked": "18.4.1",
+    "mermaid": "12.4.1",
+    "turndown": "7.2.5"
+  },
+  "devDependencies": {
+    "addons-linter": "10.18.0",
+    "esbuild": "0.28.2"
+  }
+}

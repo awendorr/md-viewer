@@ -1,0 +1,647 @@
+{
+  "extName": {
+    "message": "Markdown Viewer & Editor"
+  },
+  "extDescription": {
+    "message": "Renders .md files beautifully and lets you edit them in place (WYSIWYG or source). Themes, fonts, Mermaid, KaTeX, TOC."
+  },
+  "actionTitle": {
+    "message": "Markdown Viewer"
+  },
+  "ok": {
+    "message": "OK"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "dismiss": {
+    "message": "Dismiss"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "reset": {
+    "message": "Reset"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "saveToFile": {
+    "message": "Save to file"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "allSettings": {
+    "message": "All settings, drafts and help…"
+  },
+  "newDocument": {
+    "message": "New Markdown document"
+  },
+  "openFile": {
+    "message": "Open file (Ctrl+O)"
+  },
+  "toggleToc": {
+    "message": "Table of contents"
+  },
+  "toc": {
+    "message": "Contents"
+  },
+  "tocEmpty": {
+    "message": "No headings"
+  },
+  "toggleEdit": {
+    "message": "Editing on/off"
+  },
+  "editOn": {
+    "message": "Editing enabled"
+  },
+  "editOff": {
+    "message": "Read-only mode"
+  },
+  "unsaved": {
+    "message": "Unsaved changes"
+  },
+  "mode_wysiwyg": {
+    "message": "Rich editor (preview)"
+  },
+  "mode_split": {
+    "message": "Split: source + preview"
+  },
+  "mode_source": {
+    "message": "Markdown source"
+  },
+  "bold": {
+    "message": "Bold"
+  },
+  "italic": {
+    "message": "Italic"
+  },
+  "strike": {
+    "message": "Strikethrough"
+  },
+  "inlineCode": {
+    "message": "Inline code"
+  },
+  "blockType": {
+    "message": "Text style"
+  },
+  "paragraph": {
+    "message": "Paragraph"
+  },
+  "heading": {
+    "message": "Heading"
+  },
+  "bulletList": {
+    "message": "Bulleted list"
+  },
+  "numberedList": {
+    "message": "Numbered list"
+  },
+  "taskList": {
+    "message": "Task list"
+  },
+  "quote": {
+    "message": "Quote"
+  },
+  "insertLink": {
+    "message": "Link"
+  },
+  "linkText": {
+    "message": "Text"
+  },
+  "linkUrl": {
+    "message": "URL (leave empty to remove)"
+  },
+  "insertImage": {
+    "message": "Image"
+  },
+  "imageUrl": {
+    "message": "Image URL or path"
+  },
+  "imageAlt": {
+    "message": "Alternative text"
+  },
+  "insertTable": {
+    "message": "Table"
+  },
+  "tableCols": {
+    "message": "Columns"
+  },
+  "tableRows": {
+    "message": "Rows"
+  },
+  "tableHeader": {
+    "message": "Header"
+  },
+  "insertCodeBlock": {
+    "message": "Code block"
+  },
+  "codeLanguage": {
+    "message": "Code language"
+  },
+  "plainText": {
+    "message": "text"
+  },
+  "insertMath": {
+    "message": "Math formula (KaTeX)"
+  },
+  "editMath": {
+    "message": "Edit formula"
+  },
+  "mathDisplay": {
+    "message": "Display"
+  },
+  "mathBlock": {
+    "message": "Block (centered)"
+  },
+  "mathInline": {
+    "message": "Inline"
+  },
+  "insertDiagram": {
+    "message": "Mermaid diagram"
+  },
+  "editDiagram": {
+    "message": "Edit diagram"
+  },
+  "mermaidError": {
+    "message": "Diagram error"
+  },
+  "insertHr": {
+    "message": "Horizontal rule"
+  },
+  "undo": {
+    "message": "Undo"
+  },
+  "redo": {
+    "message": "Redo"
+  },
+  "clearFormat": {
+    "message": "Clear formatting"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copySource": {
+    "message": "Copy source"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "copyFailed": {
+    "message": "Could not copy"
+  },
+  "rowAdd": {
+    "message": "Add row"
+  },
+  "rowDel": {
+    "message": "Delete row"
+  },
+  "colAdd": {
+    "message": "Add column"
+  },
+  "colDel": {
+    "message": "Delete column"
+  },
+  "cannotDelete": {
+    "message": "That would leave the table empty"
+  },
+  "frontMatter": {
+    "message": "Front matter (edit in source mode)"
+  },
+  "alert_note": {
+    "message": "Note"
+  },
+  "alert_tip": {
+    "message": "Tip"
+  },
+  "alert_important": {
+    "message": "Important"
+  },
+  "alert_warning": {
+    "message": "Warning"
+  },
+  "alert_caution": {
+    "message": "Caution"
+  },
+  "draftSavedAt": {
+    "message": "Draft stored in browser · $1"
+  },
+  "draftSaveFailed": {
+    "message": "Could not store draft"
+  },
+  "draftRestored": {
+    "message": "Showing your edited version stored in the browser ($1)."
+  },
+  "draftUseOriginal": {
+    "message": "Discard and show original"
+  },
+  "draftOriginalChanged": {
+    "message": "The original file changed after this draft was stored. Check before saving."
+  },
+  "draftAvailable": {
+    "message": "An edited version of this file is stored in the browser ($1)."
+  },
+  "draftRestore": {
+    "message": "Restore"
+  },
+  "draftDiscard": {
+    "message": "Discard"
+  },
+  "savedTo": {
+    "message": "Saved to $1"
+  },
+  "saveDialogDone": {
+    "message": "Saved via the download dialog"
+  },
+  "saveFailed": {
+    "message": "Save failed"
+  },
+  "downloadStarted": {
+    "message": "Downloading $1"
+  },
+  "downloadFailed": {
+    "message": "Download failed"
+  },
+  "statusWords": {
+    "message": "$1 words"
+  },
+  "statusChars": {
+    "message": "$1 characters"
+  },
+  "statusReading": {
+    "message": "~$1 min read"
+  },
+  "statusModified": {
+    "message": "Modified"
+  },
+  "statusSaved": {
+    "message": "No changes"
+  },
+  "kind_file": {
+    "message": "Local file"
+  },
+  "kind_web": {
+    "message": "Web"
+  },
+  "kind_editor": {
+    "message": "Editor"
+  },
+  "lang_auto": {
+    "message": "Automatic (browser)"
+  },
+  "theme_github_dark": {
+    "message": "GitHub Dark"
+  },
+  "theme_github_light": {
+    "message": "GitHub Light"
+  },
+  "theme_github_dark_dimmed": {
+    "message": "GitHub Dark Dimmed"
+  },
+  "theme_sepia": {
+    "message": "Sepia"
+  },
+  "theme_solarized_light": {
+    "message": "Solarized Light"
+  },
+  "theme_solarized_dark": {
+    "message": "Solarized Dark"
+  },
+  "theme_nord": {
+    "message": "Nord"
+  },
+  "theme_dracula": {
+    "message": "Dracula"
+  },
+  "set_appearance": {
+    "message": "Appearance"
+  },
+  "set_theme": {
+    "message": "Theme"
+  },
+  "set_language": {
+    "message": "Interface language"
+  },
+  "set_fontSize": {
+    "message": "Font size (px)"
+  },
+  "set_lineHeight": {
+    "message": "Line height"
+  },
+  "set_codeFontSize": {
+    "message": "Code size (%)"
+  },
+  "set_contentWidth": {
+    "message": "Content width (px)"
+  },
+  "set_contentWidthHint": {
+    "message": "0 = full width"
+  },
+  "set_fonts": {
+    "message": "Fonts"
+  },
+  "set_fontBody": {
+    "message": "Body text"
+  },
+  "set_fontHeading": {
+    "message": "Headings"
+  },
+  "set_fontMono": {
+    "message": "Code"
+  },
+  "set_sameAsBody": {
+    "message": "Same as body text"
+  },
+  "set_resetFonts": {
+    "message": "Restore GitHub fonts"
+  },
+  "set_colors": {
+    "message": "Colors"
+  },
+  "set_colorsHint": {
+    "message": "Changes apply to the selected theme only. ↺ restores a single color."
+  },
+  "set_resetColors": {
+    "message": "Restore all colors of this theme"
+  },
+  "set_editor": {
+    "message": "Editor"
+  },
+  "set_viewMode": {
+    "message": "Default view"
+  },
+  "set_editable": {
+    "message": "Editable by default"
+  },
+  "set_showToc": {
+    "message": "Show table of contents"
+  },
+  "set_autoSaveDraft": {
+    "message": "Store edits in the browser"
+  },
+  "set_autoSaveDraftHint": {
+    "message": "Automatic, per file"
+  },
+  "set_autoRestoreDraft": {
+    "message": "Reopen files with stored edits"
+  },
+  "set_features": {
+    "message": "Features"
+  },
+  "set_renderFile": {
+    "message": "Render local files (file://)"
+  },
+  "set_renderWeb": {
+    "message": "Render web .md links"
+  },
+  "set_highlight": {
+    "message": "Syntax highlighting"
+  },
+  "set_math": {
+    "message": "Math (KaTeX)"
+  },
+  "set_mermaid": {
+    "message": "Mermaid diagrams"
+  },
+  "set_customCss": {
+    "message": "Custom CSS"
+  },
+  "set_customCssHint": {
+    "message": "Applied on top of the theme. Example selectors: .markdown-body, .md-toolbar"
+  },
+  "group_base": {
+    "message": "Text & background"
+  },
+  "group_ui": {
+    "message": "Interface"
+  },
+  "group_elements": {
+    "message": "Elements"
+  },
+  "group_alerts": {
+    "message": "Alerts"
+  },
+  "group_syntax": {
+    "message": "Syntax highlighting"
+  },
+  "var_bg": {
+    "message": "Background"
+  },
+  "var_fg": {
+    "message": "Text"
+  },
+  "var_muted": {
+    "message": "Muted text"
+  },
+  "var_heading": {
+    "message": "Headings"
+  },
+  "var_link": {
+    "message": "Links"
+  },
+  "var_border": {
+    "message": "Borders"
+  },
+  "var_borderMuted": {
+    "message": "Heading underline"
+  },
+  "var_selection": {
+    "message": "Selection"
+  },
+  "var_hr": {
+    "message": "Horizontal rule"
+  },
+  "var_uiBg": {
+    "message": "Toolbar background"
+  },
+  "var_uiFg": {
+    "message": "Toolbar text"
+  },
+  "var_uiBorder": {
+    "message": "Toolbar borders"
+  },
+  "var_uiHover": {
+    "message": "Hover"
+  },
+  "var_accent": {
+    "message": "Accent"
+  },
+  "var_accentFg": {
+    "message": "Text on accent"
+  },
+  "var_codeInlineBg": {
+    "message": "Inline code background"
+  },
+  "var_codeInlineFg": {
+    "message": "Inline code text"
+  },
+  "var_preBg": {
+    "message": "Code block background"
+  },
+  "var_preFg": {
+    "message": "Code block text"
+  },
+  "var_quoteFg": {
+    "message": "Quote text"
+  },
+  "var_quoteBorder": {
+    "message": "Quote bar"
+  },
+  "var_tableHeaderBg": {
+    "message": "Table header"
+  },
+  "var_tableStripe": {
+    "message": "Table stripes"
+  },
+  "var_markBg": {
+    "message": "Highlight background"
+  },
+  "var_markFg": {
+    "message": "Highlight text"
+  },
+  "var_note": {
+    "message": "Note"
+  },
+  "var_tip": {
+    "message": "Tip"
+  },
+  "var_important": {
+    "message": "Important"
+  },
+  "var_warning": {
+    "message": "Warning"
+  },
+  "var_caution": {
+    "message": "Caution"
+  },
+  "var_hlKeyword": {
+    "message": "Keywords"
+  },
+  "var_hlString": {
+    "message": "Strings"
+  },
+  "var_hlComment": {
+    "message": "Comments"
+  },
+  "var_hlNumber": {
+    "message": "Numbers & literals"
+  },
+  "var_hlTitle": {
+    "message": "Functions & titles"
+  },
+  "var_hlAttr": {
+    "message": "Attributes"
+  },
+  "var_hlBuiltIn": {
+    "message": "Built-ins"
+  },
+  "var_hlVariable": {
+    "message": "Variables"
+  },
+  "var_hlType": {
+    "message": "Types"
+  },
+  "var_hlMeta": {
+    "message": "Meta"
+  },
+  "var_hlTag": {
+    "message": "Tags"
+  },
+  "var_hlRegexp": {
+    "message": "Regular expressions"
+  },
+  "var_hlAdditionFg": {
+    "message": "Diff added text"
+  },
+  "var_hlAdditionBg": {
+    "message": "Diff added background"
+  },
+  "var_hlDeletionFg": {
+    "message": "Diff removed text"
+  },
+  "var_hlDeletionBg": {
+    "message": "Diff removed background"
+  },
+  "opt_title": {
+    "message": "Markdown Viewer settings"
+  },
+  "opt_setup": {
+    "message": "Setup"
+  },
+  "opt_permGranted": {
+    "message": "Access to websites and local files is granted."
+  },
+  "opt_permMissing": {
+    "message": "The extension needs permission to read .md pages."
+  },
+  "opt_grant": {
+    "message": "Grant permission"
+  },
+  "opt_ffFileHelp": {
+    "message": "Firefox / Zen: local files open automatically (file://). If Firefox offers to download .md files instead of showing them, see the README section \"Firefox: .md files download instead of opening\"."
+  },
+  "opt_ffSaveHelp": {
+    "message": "Firefox has no API to overwrite a file directly. \"Save\" opens a Save dialog with the same file name: pick the original folder and confirm overwrite. Your edits are always kept in the browser too."
+  },
+  "opt_fileGranted": {
+    "message": "Access to file URLs is enabled."
+  },
+  "opt_fileMissing": {
+    "message": "Local .md files cannot be opened yet: enable \"Allow access to file URLs\" on the extension's details page."
+  },
+  "opt_openExtPage": {
+    "message": "Open extension page"
+  },
+  "opt_chromeSaveHelp": {
+    "message": "Chromium: the first \"Save\" asks you to pick the file once (choose the original file); later saves (Ctrl+S) write to it directly."
+  },
+  "opt_webHelp": {
+    "message": "Links ending in .md (for example raw.githubusercontent.com) are rendered automatically. Use \"Download\" to save them."
+  },
+  "opt_drafts": {
+    "message": "Stored drafts"
+  },
+  "opt_draftsHint": {
+    "message": "Edits are stored in the browser until you save them to the file."
+  },
+  "opt_noDrafts": {
+    "message": "No stored drafts."
+  },
+  "opt_scratch": {
+    "message": "New document (editor)"
+  },
+  "opt_deleteAll": {
+    "message": "Delete all drafts"
+  },
+  "opt_deleteAllConfirm": {
+    "message": "All stored edits will be removed. This cannot be undone."
+  },
+  "opt_backup": {
+    "message": "Backup"
+  },
+  "opt_export": {
+    "message": "Export settings"
+  },
+  "opt_import": {
+    "message": "Import settings"
+  },
+  "opt_imported": {
+    "message": "Settings imported"
+  },
+  "opt_importFailed": {
+    "message": "Import failed"
+  },
+  "opt_reset": {
+    "message": "Reset all settings"
+  },
+  "opt_resetConfirm": {
+    "message": "Theme, fonts, colors and options go back to defaults. Drafts are kept."
+  }
+}

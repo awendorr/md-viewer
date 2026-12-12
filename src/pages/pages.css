@@ -1,0 +1,31 @@
+/* Options page and popup */
+body.md-options, body.md-popup { font-family: var(--md-ui-font); font-size: 14px; color: var(--md-fg); }
+body.md-options { overflow: auto; }
+.md-options-page { max-width: 860px; margin: 0 auto; padding: 32px 24px 64px; display: grid; gap: 20px; }
+.md-options-head { display: flex; align-items: center; gap: 16px; }
+.md-options-head > div:nth-child(2) { flex: 1; }
+.md-options-head h1 { margin: 0; font-size: 22px; }
+.md-options-head p { margin: 4px 0 0; color: var(--md-muted); }
+.md-options-head .md-icon { display: inline-block; }
+.md-card { border: 1px solid var(--md-ui-border); border-radius: 12px; padding: 16px 20px; background: var(--md-ui-bg); }
+.md-card h2 { margin: 0 0 10px; font-size: 16px; }
+.md-setup { margin: 0; padding-left: 18px; display: grid; gap: 8px; line-height: 1.5; }
+.md-setup li.md-ok { color: var(--md-tip); }
+.md-setup li.md-warn { color: var(--md-warning); }
+.md-setup li .md-btn-primary { margin-left: 10px; vertical-align: middle; }
+.md-drafts { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 6px; }
+.md-drafts li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 10px; border: 1px solid var(--md-ui-border); border-radius: 8px; }
+.md-draft-info { display: grid; min-width: 0; }
+.md-draft-info a, .md-draft-info span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--md-link); }
+.md-draft-info small { color: var(--md-muted); }
+.md-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.md-options-foot { color: var(--md-muted); font-size: 12px; text-align: center; }
+.md-options .md-set-section > summary { font-size: 14px; }
+
+body.md-popup { width: 280px; padding: 10px; margin: 0; background: var(--md-ui-bg) !important; height: auto; }
+.md-popup-head { display: flex; align-items: center; gap: 8px; padding: 4px 4px 10px; border-bottom: 1px solid var(--md-ui-border); margin-bottom: 6px; }
+.md-popup-item { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px; border: 0; border-radius: 6px; background: transparent; color: var(--md-ui-fg); font: inherit; cursor: pointer; text-align: left; }
+.md-popup-item:hover { background: var(--md-ui-hover); }
+.md-popup-icon { display: inline-flex; }
+.md-popup-row { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 10px; padding: 8px; }
+.md-popup-warn { font-size: 12px; color: var(--md-warning); padding: 8px; border: 1px solid var(--md-warning); border-radius: 8px; margin-bottom: 6px; display: grid; gap: 6px; }
