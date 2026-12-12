@@ -1,0 +1,647 @@
+{
+  "extName": {
+    "message": "Markdown Görüntüleyici ve Düzenleyici"
+  },
+  "extDescription": {
+    "message": ".md dosyalarını güzelce gösterir, yerinde düzenletir (WYSIWYG/kaynak). Temalar, fontlar, Mermaid, KaTeX, içindekiler."
+  },
+  "actionTitle": {
+    "message": "Markdown Görüntüleyici"
+  },
+  "ok": {
+    "message": "Tamam"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "dismiss": {
+    "message": "Kapat"
+  },
+  "delete": {
+    "message": "Sil"
+  },
+  "reset": {
+    "message": "Sıfırla"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "saveToFile": {
+    "message": "Dosyaya kaydet"
+  },
+  "download": {
+    "message": "İndir"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "allSettings": {
+    "message": "Tüm ayarlar, taslaklar ve yardım…"
+  },
+  "newDocument": {
+    "message": "Yeni Markdown belgesi"
+  },
+  "openFile": {
+    "message": "Dosya aç (Ctrl+O)"
+  },
+  "toggleToc": {
+    "message": "İçindekiler"
+  },
+  "toc": {
+    "message": "İçindekiler"
+  },
+  "tocEmpty": {
+    "message": "Başlık yok"
+  },
+  "toggleEdit": {
+    "message": "Düzenlemeyi aç/kapat"
+  },
+  "editOn": {
+    "message": "Düzenleme açık"
+  },
+  "editOff": {
+    "message": "Salt okunur mod"
+  },
+  "unsaved": {
+    "message": "Kaydedilmemiş değişiklikler"
+  },
+  "mode_wysiwyg": {
+    "message": "Zengin düzenleyici (önizleme)"
+  },
+  "mode_split": {
+    "message": "Bölünmüş: kaynak + önizleme"
+  },
+  "mode_source": {
+    "message": "Markdown kaynağı"
+  },
+  "bold": {
+    "message": "Kalın"
+  },
+  "italic": {
+    "message": "İtalik"
+  },
+  "strike": {
+    "message": "Üstü çizili"
+  },
+  "inlineCode": {
+    "message": "Satır içi kod"
+  },
+  "blockType": {
+    "message": "Metin stili"
+  },
+  "paragraph": {
+    "message": "Paragraf"
+  },
+  "heading": {
+    "message": "Başlık"
+  },
+  "bulletList": {
+    "message": "Madde işaretli liste"
+  },
+  "numberedList": {
+    "message": "Numaralı liste"
+  },
+  "taskList": {
+    "message": "Görev listesi"
+  },
+  "quote": {
+    "message": "Alıntı"
+  },
+  "insertLink": {
+    "message": "Bağlantı"
+  },
+  "linkText": {
+    "message": "Metin"
+  },
+  "linkUrl": {
+    "message": "Adres (kaldırmak için boş bırakın)"
+  },
+  "insertImage": {
+    "message": "Görsel"
+  },
+  "imageUrl": {
+    "message": "Görsel adresi veya yolu"
+  },
+  "imageAlt": {
+    "message": "Alternatif metin"
+  },
+  "insertTable": {
+    "message": "Tablo"
+  },
+  "tableCols": {
+    "message": "Sütun"
+  },
+  "tableRows": {
+    "message": "Satır"
+  },
+  "tableHeader": {
+    "message": "Başlık"
+  },
+  "insertCodeBlock": {
+    "message": "Kod bloğu"
+  },
+  "codeLanguage": {
+    "message": "Kod dili"
+  },
+  "plainText": {
+    "message": "metin"
+  },
+  "insertMath": {
+    "message": "Matematik formülü (KaTeX)"
+  },
+  "editMath": {
+    "message": "Formülü düzenle"
+  },
+  "mathDisplay": {
+    "message": "Görünüm"
+  },
+  "mathBlock": {
+    "message": "Blok (ortalı)"
+  },
+  "mathInline": {
+    "message": "Satır içi"
+  },
+  "insertDiagram": {
+    "message": "Mermaid diyagramı"
+  },
+  "editDiagram": {
+    "message": "Diyagramı düzenle"
+  },
+  "mermaidError": {
+    "message": "Diyagram hatası"
+  },
+  "insertHr": {
+    "message": "Yatay çizgi"
+  },
+  "undo": {
+    "message": "Geri al"
+  },
+  "redo": {
+    "message": "Yinele"
+  },
+  "clearFormat": {
+    "message": "Biçimlendirmeyi temizle"
+  },
+  "copy": {
+    "message": "Kopyala"
+  },
+  "copySource": {
+    "message": "Kaynağı kopyala"
+  },
+  "copied": {
+    "message": "Kopyalandı"
+  },
+  "copyFailed": {
+    "message": "Kopyalanamadı"
+  },
+  "rowAdd": {
+    "message": "Satır ekle"
+  },
+  "rowDel": {
+    "message": "Satırı sil"
+  },
+  "colAdd": {
+    "message": "Sütun ekle"
+  },
+  "colDel": {
+    "message": "Sütunu sil"
+  },
+  "cannotDelete": {
+    "message": "Tablo boş kalacağı için silinemez"
+  },
+  "frontMatter": {
+    "message": "Ön bilgi / front matter (kaynak modunda düzenlenir)"
+  },
+  "alert_note": {
+    "message": "Not"
+  },
+  "alert_tip": {
+    "message": "İpucu"
+  },
+  "alert_important": {
+    "message": "Önemli"
+  },
+  "alert_warning": {
+    "message": "Uyarı"
+  },
+  "alert_caution": {
+    "message": "Dikkat"
+  },
+  "draftSavedAt": {
+    "message": "Taslak tarayıcıda saklandı · $1"
+  },
+  "draftSaveFailed": {
+    "message": "Taslak saklanamadı"
+  },
+  "draftRestored": {
+    "message": "Tarayıcıda saklanan düzenlenmiş sürüm gösteriliyor ($1)."
+  },
+  "draftUseOriginal": {
+    "message": "Sil ve orijinali göster"
+  },
+  "draftOriginalChanged": {
+    "message": "Bu taslak saklandıktan sonra orijinal dosya değişmiş. Kaydetmeden önce kontrol edin."
+  },
+  "draftAvailable": {
+    "message": "Bu dosyanın düzenlenmiş bir sürümü tarayıcıda saklı ($1)."
+  },
+  "draftRestore": {
+    "message": "Geri yükle"
+  },
+  "draftDiscard": {
+    "message": "Sil"
+  },
+  "savedTo": {
+    "message": "$1 dosyasına kaydedildi"
+  },
+  "saveDialogDone": {
+    "message": "İndirme penceresiyle kaydedildi"
+  },
+  "saveFailed": {
+    "message": "Kaydedilemedi"
+  },
+  "downloadStarted": {
+    "message": "$1 indiriliyor"
+  },
+  "downloadFailed": {
+    "message": "İndirilemedi"
+  },
+  "statusWords": {
+    "message": "$1 kelime"
+  },
+  "statusChars": {
+    "message": "$1 karakter"
+  },
+  "statusReading": {
+    "message": "~$1 dk okuma"
+  },
+  "statusModified": {
+    "message": "Değiştirildi"
+  },
+  "statusSaved": {
+    "message": "Değişiklik yok"
+  },
+  "kind_file": {
+    "message": "Yerel dosya"
+  },
+  "kind_web": {
+    "message": "Web"
+  },
+  "kind_editor": {
+    "message": "Düzenleyici"
+  },
+  "lang_auto": {
+    "message": "Otomatik (tarayıcı)"
+  },
+  "theme_github_dark": {
+    "message": "GitHub Koyu"
+  },
+  "theme_github_light": {
+    "message": "GitHub Açık"
+  },
+  "theme_github_dark_dimmed": {
+    "message": "GitHub Koyu (Soluk)"
+  },
+  "theme_sepia": {
+    "message": "Sepya"
+  },
+  "theme_solarized_light": {
+    "message": "Solarized Açık"
+  },
+  "theme_solarized_dark": {
+    "message": "Solarized Koyu"
+  },
+  "theme_nord": {
+    "message": "Nord"
+  },
+  "theme_dracula": {
+    "message": "Dracula"
+  },
+  "set_appearance": {
+    "message": "Görünüm"
+  },
+  "set_theme": {
+    "message": "Tema"
+  },
+  "set_language": {
+    "message": "Arayüz dili"
+  },
+  "set_fontSize": {
+    "message": "Yazı boyutu (px)"
+  },
+  "set_lineHeight": {
+    "message": "Satır yüksekliği"
+  },
+  "set_codeFontSize": {
+    "message": "Kod boyutu (%)"
+  },
+  "set_contentWidth": {
+    "message": "İçerik genişliği (px)"
+  },
+  "set_contentWidthHint": {
+    "message": "0 = tam genişlik"
+  },
+  "set_fonts": {
+    "message": "Yazı tipleri"
+  },
+  "set_fontBody": {
+    "message": "Gövde metni"
+  },
+  "set_fontHeading": {
+    "message": "Başlıklar"
+  },
+  "set_fontMono": {
+    "message": "Kod"
+  },
+  "set_sameAsBody": {
+    "message": "Gövde metniyle aynı"
+  },
+  "set_resetFonts": {
+    "message": "GitHub yazı tiplerine dön"
+  },
+  "set_colors": {
+    "message": "Renkler"
+  },
+  "set_colorsHint": {
+    "message": "Değişiklikler yalnızca seçili temaya uygulanır. ↺ tek bir rengi geri alır."
+  },
+  "set_resetColors": {
+    "message": "Bu temanın tüm renklerini geri al"
+  },
+  "set_editor": {
+    "message": "Düzenleyici"
+  },
+  "set_viewMode": {
+    "message": "Varsayılan görünüm"
+  },
+  "set_editable": {
+    "message": "Varsayılan olarak düzenlenebilir"
+  },
+  "set_showToc": {
+    "message": "İçindekiler panelini göster"
+  },
+  "set_autoSaveDraft": {
+    "message": "Düzenlemeleri tarayıcıda sakla"
+  },
+  "set_autoSaveDraftHint": {
+    "message": "Otomatik, dosya başına"
+  },
+  "set_autoRestoreDraft": {
+    "message": "Dosyaları saklanan düzenlemeleriyle aç"
+  },
+  "set_features": {
+    "message": "Özellikler"
+  },
+  "set_renderFile": {
+    "message": "Yerel dosyaları göster (file://)"
+  },
+  "set_renderWeb": {
+    "message": "Web'deki .md bağlantılarını göster"
+  },
+  "set_highlight": {
+    "message": "Kod renklendirme"
+  },
+  "set_math": {
+    "message": "Matematik (KaTeX)"
+  },
+  "set_mermaid": {
+    "message": "Mermaid diyagramları"
+  },
+  "set_customCss": {
+    "message": "Özel CSS"
+  },
+  "set_customCssHint": {
+    "message": "Temanın üzerine uygulanır. Örnek seçiciler: .markdown-body, .md-toolbar"
+  },
+  "group_base": {
+    "message": "Metin ve arka plan"
+  },
+  "group_ui": {
+    "message": "Arayüz"
+  },
+  "group_elements": {
+    "message": "Öğeler"
+  },
+  "group_alerts": {
+    "message": "Uyarı kutuları"
+  },
+  "group_syntax": {
+    "message": "Kod renklendirme"
+  },
+  "var_bg": {
+    "message": "Arka plan"
+  },
+  "var_fg": {
+    "message": "Metin"
+  },
+  "var_muted": {
+    "message": "Soluk metin"
+  },
+  "var_heading": {
+    "message": "Başlıklar"
+  },
+  "var_link": {
+    "message": "Bağlantılar"
+  },
+  "var_border": {
+    "message": "Kenarlıklar"
+  },
+  "var_borderMuted": {
+    "message": "Başlık alt çizgisi"
+  },
+  "var_selection": {
+    "message": "Seçim"
+  },
+  "var_hr": {
+    "message": "Yatay çizgi"
+  },
+  "var_uiBg": {
+    "message": "Araç çubuğu arka planı"
+  },
+  "var_uiFg": {
+    "message": "Araç çubuğu metni"
+  },
+  "var_uiBorder": {
+    "message": "Araç çubuğu kenarlıkları"
+  },
+  "var_uiHover": {
+    "message": "Üzerine gelme"
+  },
+  "var_accent": {
+    "message": "Vurgu"
+  },
+  "var_accentFg": {
+    "message": "Vurgu üstü metin"
+  },
+  "var_codeInlineBg": {
+    "message": "Satır içi kod arka planı"
+  },
+  "var_codeInlineFg": {
+    "message": "Satır içi kod metni"
+  },
+  "var_preBg": {
+    "message": "Kod bloğu arka planı"
+  },
+  "var_preFg": {
+    "message": "Kod bloğu metni"
+  },
+  "var_quoteFg": {
+    "message": "Alıntı metni"
+  },
+  "var_quoteBorder": {
+    "message": "Alıntı çizgisi"
+  },
+  "var_tableHeaderBg": {
+    "message": "Tablo başlığı"
+  },
+  "var_tableStripe": {
+    "message": "Tablo çizgili satırlar"
+  },
+  "var_markBg": {
+    "message": "Vurgulama arka planı"
+  },
+  "var_markFg": {
+    "message": "Vurgulama metni"
+  },
+  "var_note": {
+    "message": "Not"
+  },
+  "var_tip": {
+    "message": "İpucu"
+  },
+  "var_important": {
+    "message": "Önemli"
+  },
+  "var_warning": {
+    "message": "Uyarı"
+  },
+  "var_caution": {
+    "message": "Dikkat"
+  },
+  "var_hlKeyword": {
+    "message": "Anahtar kelimeler"
+  },
+  "var_hlString": {
+    "message": "Metin dizeleri"
+  },
+  "var_hlComment": {
+    "message": "Yorumlar"
+  },
+  "var_hlNumber": {
+    "message": "Sayılar ve sabitler"
+  },
+  "var_hlTitle": {
+    "message": "Fonksiyonlar ve başlıklar"
+  },
+  "var_hlAttr": {
+    "message": "Öznitelikler"
+  },
+  "var_hlBuiltIn": {
+    "message": "Yerleşikler"
+  },
+  "var_hlVariable": {
+    "message": "Değişkenler"
+  },
+  "var_hlType": {
+    "message": "Tipler"
+  },
+  "var_hlMeta": {
+    "message": "Meta"
+  },
+  "var_hlTag": {
+    "message": "Etiketler"
+  },
+  "var_hlRegexp": {
+    "message": "Düzenli ifadeler"
+  },
+  "var_hlAdditionFg": {
+    "message": "Diff eklenen metin"
+  },
+  "var_hlAdditionBg": {
+    "message": "Diff eklenen arka plan"
+  },
+  "var_hlDeletionFg": {
+    "message": "Diff silinen metin"
+  },
+  "var_hlDeletionBg": {
+    "message": "Diff silinen arka plan"
+  },
+  "opt_title": {
+    "message": "Markdown Görüntüleyici ayarları"
+  },
+  "opt_setup": {
+    "message": "Kurulum"
+  },
+  "opt_permGranted": {
+    "message": "Web sitelerine ve yerel dosyalara erişim izni verildi."
+  },
+  "opt_permMissing": {
+    "message": "Eklentinin .md sayfalarını okuyabilmesi için izin gerekiyor."
+  },
+  "opt_grant": {
+    "message": "İzin ver"
+  },
+  "opt_ffFileHelp": {
+    "message": "Firefox / Zen: yerel dosyalar (file://) otomatik açılır. Firefox .md dosyalarını göstermek yerine indirmeyi öneriyorsa README'deki \"Firefox: .md dosyaları açılmak yerine iniyor\" bölümüne bakın."
+  },
+  "opt_ffSaveHelp": {
+    "message": "Firefox'ta bir dosyanın üzerine doğrudan yazacak API yok. \"Kaydet\" aynı dosya adıyla bir Kaydet penceresi açar: orijinal klasörü seçip üzerine yazmayı onaylayın. Düzenlemeleriniz ayrıca her zaman tarayıcıda saklanır."
+  },
+  "opt_fileGranted": {
+    "message": "Dosya URL'lerine erişim açık."
+  },
+  "opt_fileMissing": {
+    "message": "Yerel .md dosyaları henüz açılamaz: eklenti ayrıntı sayfasında \"Dosya URL'lerine erişime izin ver\" seçeneğini açın."
+  },
+  "opt_openExtPage": {
+    "message": "Eklenti sayfasını aç"
+  },
+  "opt_chromeSaveHelp": {
+    "message": "Chromium: ilk \"Kaydet\"te dosyayı bir kez seçersiniz (orijinal dosyayı seçin); sonraki kayıtlar (Ctrl+S) doğrudan o dosyaya yazar."
+  },
+  "opt_webHelp": {
+    "message": ".md ile biten bağlantılar (ör. raw.githubusercontent.com) otomatik gösterilir. Kaydetmek için \"İndir\"i kullanın."
+  },
+  "opt_drafts": {
+    "message": "Saklanan taslaklar"
+  },
+  "opt_draftsHint": {
+    "message": "Düzenlemeler, dosyaya kaydedene kadar tarayıcıda saklanır."
+  },
+  "opt_noDrafts": {
+    "message": "Saklanan taslak yok."
+  },
+  "opt_scratch": {
+    "message": "Yeni belge (düzenleyici)"
+  },
+  "opt_deleteAll": {
+    "message": "Tüm taslakları sil"
+  },
+  "opt_deleteAllConfirm": {
+    "message": "Saklanan tüm düzenlemeler silinecek. Bu işlem geri alınamaz."
+  },
+  "opt_backup": {
+    "message": "Yedekleme"
+  },
+  "opt_export": {
+    "message": "Ayarları dışa aktar"
+  },
+  "opt_import": {
+    "message": "Ayarları içe aktar"
+  },
+  "opt_imported": {
+    "message": "Ayarlar içe aktarıldı"
+  },
+  "opt_importFailed": {
+    "message": "İçe aktarılamadı"
+  },
+  "opt_reset": {
+    "message": "Tüm ayarları sıfırla"
+  },
+  "opt_resetConfirm": {
+    "message": "Tema, yazı tipleri, renkler ve seçenekler varsayılana döner. Taslaklar korunur."
+  }
+}
