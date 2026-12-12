@@ -21,6 +21,7 @@ Tarayıcıda açtığınız `.md` dosyalarını GitHub görünümünde gösteren
 - **Görünüm ayarları:** Varsayılan tema **GitHub Koyu** ve GitHub yazı tipleri. Hazır temalar: GitHub Koyu, GitHub Açık, GitHub Koyu (Soluk), Sepya, Solarized Açık/Koyu, Nord, Dracula. **Her renk tek tek** (metin, arka plan, bağlantı, kod, tablo, uyarılar, kod renklendirme token'ları …), gövde/başlık/kod yazı tipleri, yazı boyutu, satır yüksekliği, kod boyutu, içerik genişliği ve **özel CSS** ayarlanabilir. Ayarlar dışa/içe aktarılabilir.
 - **Dil:** Türkçe ve İngilizce arayüz (otomatik veya elle seçim).
 - **Gizlilik:** Hiçbir veri toplanmaz veya gönderilmez, uzak kod yüklenmez; tüm kütüphaneler eklentinin içindedir. Bkz. [PRIVACY.md](PRIVACY.md).
+- **Tanıtım:** Tüm özellikleri gösteren örnek dosya: [docs/demo.md](docs/demo.md).
 - **Ek:** Araç çubuğu düğmesinden **Yeni Markdown belgesi** açılabilir (boş düzenleyici; dosya açma/kaydetme ile).
 
 ## Kurulum
